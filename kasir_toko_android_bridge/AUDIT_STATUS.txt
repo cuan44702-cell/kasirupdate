@@ -1,0 +1,9 @@
+Development snapshot – Android Print Framework fallback revision
+- Web JavaScript syntax checked with Node.js.
+- Existing Bluetooth direct bridge remains (paired-device listing, RFCOMM SPP connect, direct ESC/POS, selected-address storage, disconnect and reconnect attempt).
+- NEW: WebView JavaScript bridge can render the receipt HTML in a temporary WebView and invoke Android PrintManager/createPrintDocumentAdapter, allowing installed Android print services to handle the job (service support/setup required).
+- NEW: receipt print path uses direct SPP when connected; otherwise invokes Android Print Framework on this Android wrapper.
+- Test print follows the receipt rendering path so it can test the Android system print route.
+- Source package contains blank profile and no embedded product, sales, expense or store-profile data.
+- Checks: JavaScript syntax and manifest JSON validation; files packaged.
+- NOT VERIFIED: Gradle APK build, install/run, Android Print Framework UI, specific print-service compatibility (e.g. RawBT), Bluetooth SPP connection or physical RPP02N print. Treat as development snapshot, not a tested release.
